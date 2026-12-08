@@ -11,9 +11,6 @@ import org.springframework.validation.annotation.Validated;
 @ConfigurationProperties(prefix = "springforge.common-controller-advice")
 public class CommonControllerAdviceProperties {
 
-	/**
-	 * Enables common controller advice
-	 */
-	private boolean enabled = true;
-
+  /** Enables common controller advice */
+  private boolean enabled = true;
 }

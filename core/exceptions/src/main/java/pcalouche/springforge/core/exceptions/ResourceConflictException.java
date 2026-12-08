@@ -2,11 +2,6 @@ package dev.pcalouche.springforge.core.exceptions;
 
 import lombok.experimental.StandardException;
 
-/**
- * Exception to throw when an action cannot be taken on a REST resource because it
- * conflicts with its current state.
- */
+/** Exception to throw when an action cannot be taken on a REST resource because it conflicts with its current state. */
 @StandardException
-public class ResourceConflictException extends RuntimeException {
-
-}
+public class ResourceConflictException extends RuntimeException {}
