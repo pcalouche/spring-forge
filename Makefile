@@ -1,7 +1,7 @@
 # Format the code
 .PHONY: format
 format:
-	mvn spotless:apply spring-javaformat:apply
+	mvn spotless:apply
 
 # Run tests and verify
 .PHONY: mvn-verify

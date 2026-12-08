@@ -60,7 +60,6 @@
     <git-build-hook-maven-plugin.version>3.6.0</git-build-hook-maven-plugin.version>
     <jacoco-maven-plugin.version>0.8.16</jacoco-maven-plugin.version>
     <spotless-maven-plugin.version>3.12.0</spotless-maven-plugin.version>
-    <spring-javaformat-maven-plugin.version>0.0.48</spring-javaformat-maven-plugin.version>
   </properties>
 
   <dependencyManagement>
@@ -169,6 +168,10 @@
           <version>${spotless-maven-plugin.version}</version>
           <configuration>
             <java>
+              <googleJavaFormat>
+                <style>GOOGLE</style>
+                <maxLineLength>120</maxLineLength>
+              </googleJavaFormat>
               <importOrder/>
               <removeUnusedImports/>
               <toggleOffOn>
@@ -249,20 +252,6 @@
                 <goal>configure</goal>
               </goals>
               <phase>validate</phase>
-            </execution>
-          </executions>
-        </plugin>
-        <plugin>
-          <groupId>io.spring.javaformat</groupId>
-          <artifactId>spring-javaformat-maven-plugin</artifactId>
-          <version>${spring-javaformat-maven-plugin.version}</version>
-          <executions>
-            <execution>
-              <goals>
-                <goal>validate</goal>
-              </goals>
-              <phase>validate</phase>
-              <inherited>true</inherited>
             </execution>
           </executions>
         </plugin>
@@ -455,10 +444,6 @@
         <groupId>com.rudikershaw.gitbuildhook</groupId>
         <artifactId>git-build-hook-maven-plugin</artifactId>
         <version>${git-build-hook-maven-plugin.version}</version>
-      </plugin>
-      <plugin>
-        <groupId>io.spring.javaformat</groupId>
-        <artifactId>spring-javaformat-maven-plugin</artifactId>
       </plugin>
       <plugin>
         <groupId>org.apache.maven.plugins</groupId>
