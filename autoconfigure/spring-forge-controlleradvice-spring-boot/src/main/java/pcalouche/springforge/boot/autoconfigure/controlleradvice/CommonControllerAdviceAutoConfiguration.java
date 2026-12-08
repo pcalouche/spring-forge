@@ -14,15 +14,14 @@ import org.springframework.context.annotation.Configuration;
 @Slf4j
 public class CommonControllerAdviceAutoConfiguration {
 
-	public static final String COMMON_CONTROLLER_ADVICE_BEAN_NAME = "commonControllerAdvice";
+  public static final String COMMON_CONTROLLER_ADVICE_BEAN_NAME = "commonControllerAdvice";
 
-	public CommonControllerAdviceAutoConfiguration() {
-		log.info("Applying Spring Forge Common Controller Advice Auto Configuration.");
-	}
+  public CommonControllerAdviceAutoConfiguration() {
+    log.info("Applying Spring Forge Common Controller Advice Auto Configuration.");
+  }
 
-	@Bean
-	public CommonControllerAdvice commonControllerAdvice() {
-		return new CommonControllerAdvice();
-	}
-
+  @Bean
+  public CommonControllerAdvice commonControllerAdvice() {
+    return new CommonControllerAdvice();
+  }
 }
