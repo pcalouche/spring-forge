@@ -130,7 +130,6 @@ Forge Starter POM set as its parent. Modify as needed.
 
 |       Plugin       |                              Purpose                              |           Skip Flag            |
 |--------------------|-------------------------------------------------------------------|--------------------------------|
-| Spotless           | Used for some aspects of code formatting                          | `spotless.check.skip`          |
 | Spring Java Format | Used for some aspects of code formatting                          | `spring-javaformat.skip`       |
 | Git Build Hook     | Used to process Git Hooks during the Maven lifecycle              | N/A                            |
 | Maven Surefire     | Used for running unit tests                                       | `skipTests` or `skipUnitTests` |
